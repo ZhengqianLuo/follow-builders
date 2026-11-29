@@ -17940,7 +17940,127 @@
       "title": "Swyx：another good one is https://t.co/z8Wlkvx3E9 - when you refound in public,...",
       "url": "https://x.com/swyx/status/2126072968761721013",
       "sentAt": "2026-11-28T04:52:07.442Z"
+    },
+    "tweet:2126386932989210714": {
+      "type": "tweet",
+      "title": "Thariq：Models should be scored more like an RPG stat sheet than a leaderboard....",
+      "url": "https://x.com/trq212/status/2126386932989210714",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "topic:Thariq：Models should be scored more like an RPG stat sheet than a leaderboard....": {
+      "type": "topic",
+      "title": "Thariq：Models should be scored more like an RPG stat sheet than a leaderboard....",
+      "url": "https://x.com/trq212/status/2126386932989210714",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "tweet:2126382660780167304": {
+      "type": "tweet",
+      "title": "Ryo Lu：the race is not inevitable last year was fun. the models weren't that good yet,...",
+      "url": "https://x.com/ryolu_/status/2126382660780167304",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "topic:Ryo Lu：the race is not inevitable last year was fun. the models weren't that good yet,...": {
+      "type": "topic",
+      "title": "Ryo Lu：the race is not inevitable last year was fun. the models weren't that good yet,...",
+      "url": "https://x.com/ryolu_/status/2126382660780167304",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "tweet:2126326428522442812": {
+      "type": "tweet",
+      "title": "Nikunj Kothari：The greatest tragedy right now in Silicon Valley that NO one wants to talk...",
+      "url": "https://x.com/nikunj/status/2126326428522442812",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "topic:Nikunj Kothari：The greatest tragedy right now in Silicon Valley that NO one wants to talk...": {
+      "type": "topic",
+      "title": "Nikunj Kothari：The greatest tragedy right now in Silicon Valley that NO one wants to talk...",
+      "url": "https://x.com/nikunj/status/2126326428522442812",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "tweet:2126386934918651919": {
+      "type": "tweet",
+      "title": "Thariq：for example I asked both Claude (left) and Codex (right) to generate images for...",
+      "url": "https://x.com/trq212/status/2126386934918651919",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "topic:Thariq：for example I asked both Claude (left) and Codex (right) to generate images for...": {
+      "type": "topic",
+      "title": "Thariq：for example I asked both Claude (left) and Codex (right) to generate images for...",
+      "url": "https://x.com/trq212/status/2126386934918651919",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "tweet:2126389098227376238": {
+      "type": "tweet",
+      "title": "Aaron Levie：This is the diffusion challenge and opportunity in a nutshell. Most people will...",
+      "url": "https://x.com/levie/status/2126389098227376238",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "topic:Aaron Levie：This is the diffusion challenge and opportunity in a nutshell. Most people will...": {
+      "type": "topic",
+      "title": "Aaron Levie：This is the diffusion challenge and opportunity in a nutshell. Most people will...",
+      "url": "https://x.com/levie/status/2126389098227376238",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "tweet:2126386936579600522": {
+      "type": "tweet",
+      "title": "Thariq：this is also a call for evals",
+      "url": "https://x.com/trq212/status/2126386936579600522",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "topic:Thariq：this is also a call for evals": {
+      "type": "topic",
+      "title": "Thariq：this is also a call for evals",
+      "url": "https://x.com/trq212/status/2126386936579600522",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "tweet:2126397711033438535": {
+      "type": "tweet",
+      "title": "Dan Shipper：if you like me have looked at the exponential increase in AI capabilities you...",
+      "url": "https://x.com/danshipper/status/2126397711033438535",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "topic:Dan Shipper：if you like me have looked at the exponential increase in AI capabilities you...": {
+      "type": "topic",
+      "title": "Dan Shipper：if you like me have looked at the exponential increase in AI capabilities you...",
+      "url": "https://x.com/danshipper/status/2126397711033438535",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "podcast:01a21efa-24c7-73e6-9c0f-67c191aeb8ff": {
+      "type": "podcast",
+      "title": "Latent Space: Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "topic:Latent Space: Inside the AI Training Data Market — Gabe Greenberg, G2i": {
+      "type": "topic",
+      "title": "Latent Space: Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "tweet:2126416639344472142": {
+      "type": "tweet",
+      "title": "Guillermo Rauch：I love asking agents to investigate and describe the never-seen-before...",
+      "url": "https://x.com/rauchg/status/2126416639344472142",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "topic:Guillermo Rauch：I love asking agents to investigate and describe the never-seen-before...": {
+      "type": "topic",
+      "title": "Guillermo Rauch：I love asking agents to investigate and describe the never-seen-before...",
+      "url": "https://x.com/rauchg/status/2126416639344472142",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "tweet:2126434620816384451": {
+      "type": "tweet",
+      "title": "Guillermo Rauch：Wow! @floraai is incredible, so this is high praise https://t.co/w31uccw3hF",
+      "url": "https://x.com/rauchg/status/2126434620816384451",
+      "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "topic:Guillermo Rauch：Wow! @floraai is incredible, so this is high praise https://t.co/w31uccw3hF": {
+      "type": "topic",
+      "title": "Guillermo Rauch：Wow! @floraai is incredible, so this is high praise https://t.co/w31uccw3hF",
+      "url": "https://x.com/rauchg/status/2126434620816384451",
+      "sentAt": "2026-11-29T03:53:36.507Z"
     }
   },
-  "updatedAt": "2026-11-28T04:52:07.442Z"
+  "updatedAt": "2026-11-29T03:53:36.507Z"
 }
