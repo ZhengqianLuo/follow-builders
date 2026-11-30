@@ -18060,7 +18060,127 @@
       "title": "Guillermo Rauch：Wow! @floraai is incredible, so this is high praise https://t.co/w31uccw3hF",
       "url": "https://x.com/rauchg/status/2126434620816384451",
       "sentAt": "2026-11-29T03:53:36.507Z"
+    },
+    "tweet:2126732153560170710": {
+      "type": "tweet",
+      "title": "Amjad Masad：I was honestly skeptical of the “Claude sabotage” claims but the data is in and...",
+      "url": "https://x.com/amasad/status/2126732153560170710",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "topic:Amjad Masad：I was honestly skeptical of the “Claude sabotage” claims but the data is in and...": {
+      "type": "topic",
+      "title": "Amjad Masad：I was honestly skeptical of the “Claude sabotage” claims but the data is in and...",
+      "url": "https://x.com/amasad/status/2126732153560170710",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "tweet:2126714525894533192": {
+      "type": "tweet",
+      "title": "Thariq：The margin of error we give AIs is 100x less than that of a human. A single...",
+      "url": "https://x.com/trq212/status/2126714525894533192",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "topic:Thariq：The margin of error we give AIs is 100x less than that of a human. A single...": {
+      "type": "topic",
+      "title": "Thariq：The margin of error we give AIs is 100x less than that of a human. A single...",
+      "url": "https://x.com/trq212/status/2126714525894533192",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "tweet:2126714527873991069": {
+      "type": "tweet",
+      "title": "Thariq：This is a key part of the intelligence explosion. The models have been smarter...",
+      "url": "https://x.com/trq212/status/2126714527873991069",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "topic:Thariq：This is a key part of the intelligence explosion. The models have been smarter...": {
+      "type": "topic",
+      "title": "Thariq：This is a key part of the intelligence explosion. The models have been smarter...",
+      "url": "https://x.com/trq212/status/2126714527873991069",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "tweet:2126714529098658114": {
+      "type": "tweet",
+      "title": "Thariq：I think this is going to be especially true of outcomes. e.g. \"make a billion...",
+      "url": "https://x.com/trq212/status/2126714529098658114",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "topic:Thariq：I think this is going to be especially true of outcomes. e.g. \"make a billion...": {
+      "type": "topic",
+      "title": "Thariq：I think this is going to be especially true of outcomes. e.g. \"make a billion...",
+      "url": "https://x.com/trq212/status/2126714529098658114",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "tweet:2126799282208710821": {
+      "type": "tweet",
+      "title": "Aaron Levie：There are lots of conclusions from the Situational Awareness letter that are...",
+      "url": "https://x.com/levie/status/2126799282208710821",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "topic:Aaron Levie：There are lots of conclusions from the Situational Awareness letter that are...": {
+      "type": "topic",
+      "title": "Aaron Levie：There are lots of conclusions from the Situational Awareness letter that are...",
+      "url": "https://x.com/levie/status/2126799282208710821",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "tweet:2126744236087468258": {
+      "type": "tweet",
+      "title": "Peter Yang：What is the new business model for software? Especially something that a...",
+      "url": "https://x.com/petergyang/status/2126744236087468258",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "topic:Peter Yang：What is the new business model for software? Especially something that a...": {
+      "type": "topic",
+      "title": "Peter Yang：What is the new business model for software? Especially something that a...",
+      "url": "https://x.com/petergyang/status/2126744236087468258",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "podcast:01a21990-d1c6-7354-bf88-7bee4614656f": {
+      "type": "podcast",
+      "title": "Latent Space: How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "url": "https://www.youtube.com/watch?v=qjPcaZf_plo",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "topic:Latent Space: How Clay Builds GTM Agents — Jeff Barg, Head of AI": {
+      "type": "topic",
+      "title": "Latent Space: How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "url": "https://www.youtube.com/watch?v=qjPcaZf_plo",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "tweet:2126703532082639356": {
+      "type": "tweet",
+      "title": "Nikunj Kothari：Read through the SALP letter last night and worked with Claude to paint the...",
+      "url": "https://x.com/nikunj/status/2126703532082639356",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "topic:Nikunj Kothari：Read through the SALP letter last night and worked with Claude to paint the...": {
+      "type": "topic",
+      "title": "Nikunj Kothari：Read through the SALP letter last night and worked with Claude to paint the...",
+      "url": "https://x.com/nikunj/status/2126703532082639356",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "tweet:2126892227586863557": {
+      "type": "tweet",
+      "title": "Swyx：mildly disagree in that ive been finding imagegen models more \"creative\" and...",
+      "url": "https://x.com/swyx/status/2126892227586863557",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "topic:Swyx：mildly disagree in that ive been finding imagegen models more \"creative\" and...": {
+      "type": "topic",
+      "title": "Swyx：mildly disagree in that ive been finding imagegen models more \"creative\" and...",
+      "url": "https://x.com/swyx/status/2126892227586863557",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "tweet:2126838891537944830": {
+      "type": "tweet",
+      "title": "Nan Yu：Every couple of months I unhide the \"for you\" tab on this site, get a minor...",
+      "url": "https://x.com/thenanyu/status/2126838891537944830",
+      "sentAt": "2026-11-30T04:25:47.331Z"
+    },
+    "topic:Nan Yu：Every couple of months I unhide the \"for you\" tab on this site, get a minor...": {
+      "type": "topic",
+      "title": "Nan Yu：Every couple of months I unhide the \"for you\" tab on this site, get a minor...",
+      "url": "https://x.com/thenanyu/status/2126838891537944830",
+      "sentAt": "2026-11-30T04:25:47.331Z"
     }
   },
-  "updatedAt": "2026-11-29T03:53:36.507Z"
+  "updatedAt": "2026-11-30T04:25:47.331Z"
 }
