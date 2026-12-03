@@ -1,7 +1,7 @@
 {
   "version": 1,
   "promptVersion": "deep-read-zh-v1",
-  "updatedAt": "2026-12-02T18:22:49.634Z",
+  "updatedAt": "2026-12-03T22:13:17.571Z",
   "summaries": {
     "deep-read-zh-v1:tweet:2071740419030053227:9f69343745e629b3": {
       "itemId": "tweet:2071740419030053227",
@@ -22742,6 +22742,161 @@
             "label": "创作愿景",
             "text": "我想像写剧本或谱一首永远演奏的乐曲一样对待软件：人们可以栖居其中、诠释它并传承下去，为作者永远看不到的表演留出空间。",
             "reference": "推文结尾"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128294166715380114:7735a6238edf0e64": {
+      "itemId": "tweet:2128294166715380114",
+      "sourceHash": "7735a6238edf0e64",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Thariq：this seems like a good idea. beyond the RSI pacing benefits, having internal...",
+      "url": "https://x.com/trq212/status/2128294166715380114",
+      "generatedAt": "2026-12-03T22:12:32.120Z",
+      "summary": {
+        "title": "Thariq：内部模型强于公开模型有违公平与丰盛精神",
+        "summary": "Thariq 在推文中表示，他认同某个提议（推文链接指向的具体内容未在文本中展开），认为这似乎是个好主意。他提到，除了 RSI（重复性劳损）节奏方面的好处外，拥有比公开模型更强大的内部模型一直让他感觉违背了公平与丰盛的精神。不过他也指出，在定价和分类器方面仍有一些棘手的问题需要解决。推文获得了 785 个赞、23 次转发和 45 条回复，显示该观点在社区中引发了一定讨论。",
+        "excerpts": [
+          {
+            "label": "观点",
+            "text": "这似乎是个好主意。除了 RSI 节奏方面的好处外，拥有比公开模型更强大的内部模型一直让我感觉违背了公平与丰盛的精神。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "保留意见",
+            "text": "不过，在定价和分类器方面仍有一些棘手的问题需要解决。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "互动数据",
+            "text": "该推文获得 785 个赞、23 次转发和 45 条回复，显示观点引发一定讨论。",
+            "reference": "推文互动数据"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128229982975689048:b545faa279c4a79e": {
+      "itemId": "tweet:2128229982975689048",
+      "sourceHash": "b545faa279c4a79e",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Josh Woodward：New in Gemini: You can now give tasks to Gemini in 184 more countries for free!...",
+      "url": "https://x.com/joshwoodward/status/2128229982975689048",
+      "generatedAt": "2026-12-03T22:12:35.950Z",
+      "summary": {
+        "title": "Gemini 任务功能扩展至 184 个国家和地区，免费开放",
+        "summary": "Google 的 Gemini 产品负责人 Josh Woodward 在 X 上宣布，Gemini 的任务功能现已免费向 184 个国家和地区开放。在过去的 15 天里，借助新的 Gemini 模型，支持的国家和地区数量从 6 个迅速扩展到 184 个。Woodward 指出，大多数人仍将 AI 视为问答机器，但最近几周，许多 Gemini 用户开始养成新习惯：将任务交给 Gemini，让它作为个人助理在后台节省时间和金钱。这一更新标志着 Gemini 从单纯的对话工具向主动执行任务的智能体转变，并大幅扩大了全球用户的可用范围。",
+        "excerpts": [
+          {
+            "label": "核心数据",
+            "text": "在过去的 15 天里，借助新的 Gemini 模型，支持任务功能的国家和地区数量从 6 个扩展到 184 个。",
+            "reference": "推文原文"
+          },
+          {
+            "label": "用户习惯转变",
+            "text": "大多数人仍将 AI 视为问答机器，但最近几周，许多 Gemini 用户开始养成新习惯：将任务交给 Gemini，让它作为个人助理在后台节省时间和金钱。",
+            "reference": "推文原文"
+          },
+          {
+            "label": "产品定位",
+            "text": "你可以将任务交给 Gemini，它会作为你的个人助理，在后台为你节省时间和金钱。",
+            "reference": "推文原文"
+          },
+          {
+            "label": "免费开放",
+            "text": "现在你可以在 184 个国家和地区免费向 Gemini 下达任务。",
+            "reference": "推文原文"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:podcast:01a239ac-d265-7df0-b662-80ddbf84da4e:d6f69244f6ab2e0b": {
+      "itemId": "podcast:01a239ac-d265-7df0-b662-80ddbf84da4e",
+      "sourceHash": "d6f69244f6ab2e0b",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Latent Space: 🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
+      "generatedAt": "2026-12-03T22:13:13.775Z",
+      "summary": {
+        "title": "为什么LLM可能先掌握科学方法而非生物学——Sri Kosuri与Octant的探索",
+        "summary": "本期播客邀请Octant Bio联合创始人兼CEO Sri Kosuri，探讨AI在药物发现中的角色。Kosuri提出一个反直觉观点：LLM和AI可能更擅长科学方法（即人类思想的书面化），而非直接理解生物学，因为生物学比人类思想更复杂。药物发现效果不佳的根本原因是模型不好，而非从业者愚蠢。Kosuri回顾了个人经历：从George Church实验室到UCLA终身教职，后创办Octant。Octant首个药物已进入临床试验，并正在收集大量数据，将通过竞赛公开。他强调数据生产者与模型构建者应合一，并举例说明亲自动手实验的价值。Octant早期开源了COVID检测平台swabseq，利用测序实现廉价定量检测，在UCLA完成数百万次测试。Kosuri的工作聚焦于控制输入（DNA合成）、导入细胞和分子多重读出，以实现大规模并行实验。Octant成立于2017年，最初定位为平台公司，旨在全面理解小分子与人类生理靶点的相互作用。他分析了生物技术行业的商业模式：药物开发周期长、失败率高，但成功后利润丰厚；美国市场高价支撑创新，初创公司常被大药企收购。成功的生物技术公司通常具备首创疾病领域、显著药效和可防御的平台优势，如Regeneron和Vertex。Kosuri希望建立长期公司，专注于非共识、被忽视的问题，如Vertex治愈囊性纤维化却鲜为人知。Octant的战略基于Hamilton Helmer的七种力量框架，特别是过程力量和链式优势。Octant构建小分子校正剂，针对突变蛋白的折叠和运输问题，首个项目针对视紫红质相关的视网膜色素变性。他们使用深度突变扫描在人类细胞中构建所有可能突变，并开发高通量化学平台，每周合成约5000个类似物。Kosuri还讨论了小分子药物的优势与挑战：小分子能到达体内每个细胞和蛋白质，生产成本低，但脱靶效应导致安全性问题，且安全性数据缺乏共享。为此，Octant发起了名为Open Admit的小分子安全性预测盲测竞赛，聚焦PXR靶点，得到ARPA-H、盖茨基金会和Astera Institute支持，吸引了数百个团队参与。如果能够预测小分子安全性，小分子药物将像抗体一样具有可预测的药代动力学和较低毒性。Kosuri认为药物开发行业的经济激励存在问题，应更多奖励创新，并希望更多人投身该领域。Octant正在招聘对驱动智能体循环感兴趣的人才。",
+        "excerpts": [
+          {
+            "label": "核心观点",
+            "text": "生物学比人类思想更复杂。药物发现效果不佳是因为模型不好，而不是因为人们愚蠢。LLM和AI可能更擅长科学方法（即人类思想的书面化），而不是理解生物学。",
+            "reference": "00:00-00:30"
+          },
+          {
+            "label": "个人经历",
+            "text": "Sri Kosuri在George Church的实验室工作过，在UCLA获得终身教职后离开创办Octant。Octant的首个药物已进入临床试验。",
+            "reference": "00:30-01:00"
+          },
+          {
+            "label": "数据与模型",
+            "text": "很容易收集大量数据却没有提供有意义的见解。模型有输入和预测，但需要明确为什么要预测。如果有一个能预测任意细胞类型基因表达的先知，人们往往说不清这会改变什么。",
+            "reference": "01:00-01:30"
+          },
+          {
+            "label": "亲自动手的价值",
+            "text": "讲述者曾与朋友Leon在生物系克隆东西，并制作海报参加系里retreat，但被大家嘲笑，因为克隆对生物学家来说是最简单的事情。亲自动手做实验能建立物理直觉，从而判断他人声称的难易是否真实。",
+            "reference": "01:30-02:00"
+          },
+          {
+            "label": "COVID检测创新",
+            "text": "早期在Octant开源了平台后端用于构建COVID测试，称为swabseq，利用测序作为廉价定量读出。通过加入反向序列的RNA作为内标，简化了纯化步骤，使测序检测COVID变得定量且便宜，在UCLA部署后，用五个人完成了数百万次测试。",
+            "reference": "02:00-02:30"
+          },
+          {
+            "label": "商业模式分析",
+            "text": "生物技术公司通常要么开发药物，要么成为横向工具公司。药物具有类似软件的高利润，但开发周期长且失败率高。美国药物创新依赖于其市场支付高价，但初创公司往往在临床开发和商业化方面不如大型药企，因此常被收购。",
+            "reference": "02:30-03:00"
+          },
+          {
+            "label": "成功案例",
+            "text": "成功的生物技术公司通常需要首创疾病领域、药物效果显著，以及可重复的平台优势，如Regeneron的人源化小鼠抗体和Vertex的囊性纤维化药物。Vertex通过开发小分子校正剂治愈囊性纤维化，成为市值1000亿美元的公司，但该领域鲜为人知。",
+            "reference": "03:00-03:30"
+          },
+          {
+            "label": "Open Admit竞赛",
+            "text": "Octant发起了名为Open Admit的小分子安全性预测盲测竞赛，聚焦PXR靶点，因为大约有100-200个蛋白质与毒性相关。竞赛允许匿名提交，获胜者无需开源代码，只需提供模型报告。目前结果尚未显示出明显的差异化优势。竞赛得到了ARPA-H、盖茨基金会和Astera Institute等非营利组织的支持，吸引了大量参与者。",
+            "reference": "03:30-04:00"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128193805446746423:65d9ee07958cdba0": {
+      "itemId": "tweet:2128193805446746423",
+      "sourceHash": "65d9ee07958cdba0",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Guillermo Rauch：🆒 We shipped AI Gateway MCP tools in Vercel MCP (e.g.:...",
+      "url": "https://x.com/rauchg/status/2128193805446746423",
+      "generatedAt": "2026-12-03T22:13:17.570Z",
+      "summary": {
+        "title": "Vercel MCP 新增 AI Gateway 工具，让编码代理也能生成图像",
+        "summary": "Guillermo Rauch 宣布 Vercel MCP 中发布了 AI Gateway MCP 工具，例如 generate_ai_gateway_text 和 generate_ai_gateway_decision。这意味着，如果编码代理连接到 Vercel 的 MCP 来读取跟踪和日志，它现在也可以生成图像。Rauch 进一步展望，一旦 MCP Events 被广泛部署，将能够获得图像/视频生成的回调、调度批量 AI 推理等，这将带来更强大的能力。这条推文展示了 Vercel 在 MCP 生态中的持续投入，将 AI Gateway 的能力通过 MCP 工具暴露给编码代理，使代理不仅能分析数据，还能主动生成内容，为开发者工作流带来新的自动化可能性。",
+        "excerpts": [
+          {
+            "label": "核心发布",
+            "text": "我们在 Vercel MCP 中发布了 AI Gateway MCP 工具，例如 generate_ai_gateway_text 和 generate_ai_gateway_decision。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "应用场景",
+            "text": "例如，如果你的编码代理连接到我们的 MCP 来读取跟踪和日志，它现在也可以生成图像。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "未来展望",
+            "text": "想象一下，一旦 MCP Events 被广泛部署，获得图像/视频生成的回调、调度批量 AI 推理……这将会变得多么强大。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "互动数据",
+            "text": "该推文获得 166 个赞、6 次转发和 44 条回复，显示社区对 Vercel MCP 新功能的关注。",
+            "reference": "推文互动数据"
           }
         ],
         "materials": []
