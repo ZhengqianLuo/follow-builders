@@ -18540,7 +18540,127 @@
       "title": "Claude：New Claude models will be available as they launch in AWS Regions, with...",
       "url": "https://x.com/claudeai/status/2128280617129275698",
       "sentAt": "2026-12-03T22:13:19.892Z"
+    },
+    "tweet:2128507514912407674": {
+      "type": "tweet",
+      "title": "Claude：Claude is now on Apple Watch. Start a voice conversation from your wrist, or...",
+      "url": "https://x.com/claudeai/status/2128507514912407674",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "topic:Claude：Claude is now on Apple Watch. Start a voice conversation from your wrist, or...": {
+      "type": "topic",
+      "title": "Claude：Claude is now on Apple Watch. Start a voice conversation from your wrist, or...",
+      "url": "https://x.com/claudeai/status/2128507514912407674",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "tweet:2128395632465576043": {
+      "type": "tweet",
+      "title": "Thibault Sottiaux：My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "topic:Thibault Sottiaux：My dot just confirmed that the reset is done": {
+      "type": "topic",
+      "title": "Thibault Sottiaux：My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "tweet:2128554301614420249": {
+      "type": "tweet",
+      "title": "Google Labs：🚨NEW EXPERIMENT 🚨 Meet Pillowfort: a new experimental game creation canvas...",
+      "url": "https://x.com/GoogleLabs/status/2128554301614420249",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "topic:Google Labs：🚨NEW EXPERIMENT 🚨 Meet Pillowfort: a new experimental game creation canvas...": {
+      "type": "topic",
+      "title": "Google Labs：🚨NEW EXPERIMENT 🚨 Meet Pillowfort: a new experimental game creation canvas...",
+      "url": "https://x.com/GoogleLabs/status/2128554301614420249",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "tweet:2128554320027066723": {
+      "type": "tweet",
+      "title": "Claude：Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and...",
+      "url": "https://x.com/claudeai/status/2128554320027066723",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "topic:Claude：Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and...": {
+      "type": "topic",
+      "title": "Claude：Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and...",
+      "url": "https://x.com/claudeai/status/2128554320027066723",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "tweet:2128588951602811012": {
+      "type": "tweet",
+      "title": "Guillermo Rauch：I wrote up a field guide on surviving this cryptographic \"apocalypse\", and the...",
+      "url": "https://x.com/rauchg/status/2128588951602811012",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "topic:Guillermo Rauch：I wrote up a field guide on surviving this cryptographic \"apocalypse\", and the...": {
+      "type": "topic",
+      "title": "Guillermo Rauch：I wrote up a field guide on surviving this cryptographic \"apocalypse\", and the...",
+      "url": "https://x.com/rauchg/status/2128588951602811012",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "tweet:2128619417483592118": {
+      "type": "tweet",
+      "title": "Guillermo Rauch：We're testing the rollout of P-384 certificates on Vercel CDN....",
+      "url": "https://x.com/rauchg/status/2128619417483592118",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "topic:Guillermo Rauch：We're testing the rollout of P-384 certificates on Vercel CDN....": {
+      "type": "topic",
+      "title": "Guillermo Rauch：We're testing the rollout of P-384 certificates on Vercel CDN....",
+      "url": "https://x.com/rauchg/status/2128619417483592118",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "tweet:2128718792188703039": {
+      "type": "tweet",
+      "title": "Thibault Sottiaux：Actually, make it $1M. See you there. https://t.co/wl6cKHPpD4",
+      "url": "https://x.com/thsottiaux/status/2128718792188703039",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "topic:Thibault Sottiaux：Actually, make it $1M. See you there. https://t.co/wl6cKHPpD4": {
+      "type": "topic",
+      "title": "Thibault Sottiaux：Actually, make it $1M. See you there. https://t.co/wl6cKHPpD4",
+      "url": "https://x.com/thsottiaux/status/2128718792188703039",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "podcast:01a23f3d-c179-714f-b133-e0927c964c0d": {
+      "type": "podcast",
+      "title": "Latent Space: Deep Dive on Grok Bot 1.0",
+      "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "topic:Latent Space: Deep Dive on Grok Bot 1.0": {
+      "type": "topic",
+      "title": "Latent Space: Deep Dive on Grok Bot 1.0",
+      "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "tweet:2128602747851116555": {
+      "type": "tweet",
+      "title": "Amjad Masad：Replit users are starting to put Agent to work on week-long projects and are...",
+      "url": "https://x.com/amasad/status/2128602747851116555",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "topic:Amjad Masad：Replit users are starting to put Agent to work on week-long projects and are...": {
+      "type": "topic",
+      "title": "Amjad Masad：Replit users are starting to put Agent to work on week-long projects and are...",
+      "url": "https://x.com/amasad/status/2128602747851116555",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "tweet:2128724609763877013": {
+      "type": "tweet",
+      "title": "Swyx：🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s...",
+      "url": "https://x.com/swyx/status/2128724609763877013",
+      "sentAt": "2026-12-04T11:37:45.967Z"
+    },
+    "topic:Swyx：🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s...": {
+      "type": "topic",
+      "title": "Swyx：🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s...",
+      "url": "https://x.com/swyx/status/2128724609763877013",
+      "sentAt": "2026-12-04T11:37:45.967Z"
     }
   },
-  "updatedAt": "2026-12-03T22:13:19.892Z"
+  "updatedAt": "2026-12-04T11:37:45.967Z"
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "promptVersion": "deep-read-zh-v1",
-  "updatedAt": "2026-12-03T22:13:17.571Z",
+  "updatedAt": "2026-12-04T11:37:44.093Z",
   "summaries": {
     "deep-read-zh-v1:tweet:2071740419030053227:9f69343745e629b3": {
       "itemId": "tweet:2071740419030053227",
@@ -22897,6 +22897,186 @@
             "label": "互动数据",
             "text": "该推文获得 166 个赞、6 次转发和 44 条回复，显示社区对 Vercel MCP 新功能的关注。",
             "reference": "推文互动数据"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128554301614420249:fd3098529c3470b2": {
+      "itemId": "tweet:2128554301614420249",
+      "sourceHash": "fd3098529c3470b2",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Google Labs：🚨NEW EXPERIMENT 🚨 Meet Pillowfort: a new experimental game creation canvas...",
+      "url": "https://x.com/GoogleLabs/status/2128554301614420249",
+      "generatedAt": "2026-12-04T11:36:49.536Z",
+      "summary": {
+        "title": "Google Labs 推出实验性游戏创作画布 Pillowfort",
+        "summary": "Google Labs 发布了一个名为 Pillowfort 的新实验项目，这是一个面向游戏制作者的创作画布，旨在将想法或草图转化为可玩、可混音的 2D 和 3D 游戏。该工具强调在创作过程中提供每一步的亲手控制，让创作者能够深度参与游戏制作。Pillowfort 目前仅对 18 岁以上、在支持国家/地区的用户开放，可通过指定链接试用。这一发布展示了 Google 在生成式 AI 与游戏开发工具结合方面的探索，为游戏创作者提供了新的实验性平台。",
+        "excerpts": [
+          {
+            "label": "产品定位",
+            "text": "Pillowfort 是一个新的实验性游戏创作画布，与游戏制作者共同构建，为游戏制作者服务。",
+            "reference": "推文原文"
+          },
+          {
+            "label": "核心功能",
+            "text": "将你的想法或自己的草图转化为可玩、可混音的 2D 和 3D 游戏，并在每一步提供亲手控制。",
+            "reference": "推文原文"
+          },
+          {
+            "label": "可用性",
+            "text": "今天即可在指定链接试用，仅限 18 岁以上、在支持国家/地区的用户。",
+            "reference": "推文原文"
+          },
+          {
+            "label": "发布形式",
+            "text": "以“新实验”形式发布，延续 Google Labs 的实验性产品风格。",
+            "reference": "推文原文"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128619417483592118:f79c4733192ceddd": {
+      "itemId": "tweet:2128619417483592118",
+      "sourceHash": "f79c4733192ceddd",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Guillermo Rauch：We're testing the rollout of P-384 certificates on Vercel CDN....",
+      "url": "https://x.com/rauchg/status/2128619417483592118",
+      "generatedAt": "2026-12-04T11:36:54.979Z",
+      "summary": {
+        "title": "Vercel CDN 测试 P-384 证书，迈向抗量子安全",
+        "summary": "Guillermo Rauch 宣布 Vercel CDN 正在测试部署 P-384 证书，使 vercel.com 在 SSL Labs 的测试中获得 96/100 分，这是目前公开网络上能达到的最高抗量子准备度。P-384 是一种更强的 384 位椭圆曲线，取代了 P-256 和 RSA-2048，符合 NSA 的过渡期指导。结合 Vercel 已部署的后量子流量加密（X25519MLKEM768），这是目前开放网络上可部署的最强 TLS 配置。剩余的 4 分留给原生后量子证书（如 Merkle Tree Certificates），浏览器和 CA 计划在 2027 年实现。Rauch 邀请用户回复帖子参与实验并提供反馈。",
+        "excerpts": [
+          {
+            "label": "数据",
+            "text": "vercel.com 在 SSL Labs 测试中获得 96/100 分，是目前公开网络上能达到的最高抗量子准备度。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "观点",
+            "text": "P-384 是一种更强的 384 位椭圆曲线，取代 P-256 和 RSA-2048，符合 NSA 的过渡期指导。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "观点",
+            "text": "结合 Vercel 已部署的后量子流量加密（X25519MLKEM768），这是目前开放网络上可部署的最强 TLS 配置。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "观点",
+            "text": "剩余的 4 分留给原生后量子证书（如 Merkle Tree Certificates），浏览器和 CA 计划在 2027 年实现。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "案例",
+            "text": "Rauch 邀请用户回复帖子参与实验并提供反馈，表示会通过 X 私信联系。",
+            "reference": "推文正文"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:podcast:01a23f3d-c179-714f-b133-e0927c964c0d:922a5fbcab8319fd": {
+      "itemId": "podcast:01a23f3d-c179-714f-b133-e0927c964c0d",
+      "sourceHash": "922a5fbcab8319fd",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Latent Space: Deep Dive on Grok Bot 1.0",
+      "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg",
+      "generatedAt": "2026-12-04T11:37:34.371Z",
+      "summary": {
+        "title": "Latent Space 深度解析 Grok Bot 1.0",
+        "summary": "本期 Latent Space 播客聚焦 GroqBot 1.0，由 Matt Palmer 和 Lauren Tan 分享其设计理念与开发实践。Grok Bot 1.0 捆绑了多人队友、主动队友、更多能力、更多计算机使用、更多连接和更多生产能力等功能，标志着从“代理”到“数字同事”的转变。团队强调自下而上的开发模式，大量使用功能标志进行实验，只有获得内部产品市场契合的功能才会发布。在技能设计上，他们主张避免上下文污染，将技能视为宏扩展，仅在有意调用时引入，并保持技能主体简短。同时，团队不断重写 GroqBot 以适应模型进步，避免构建过时功能。播客还讨论了技能调用其他模型、技能附带代码与调用日志等未来方向，以及团队文化中的真理寻求和任人唯贤。此外，嘉宾表达了对 AI 领域快速发展的乐观与担忧，强调同理心，并提醒避免“生产力剧场”。",
+        "excerpts": [
+          {
+            "label": "数据",
+            "text": "上个月发布了 11,000 个拉取请求，但这并不意味着有 11,000 个新功能。",
+            "reference": "播客开头"
+          },
+          {
+            "label": "观点",
+            "text": "从“代理”到“机器人”的转变代表着向数字同事的转变，它们不断学习、加入会议并主动行动。",
+            "reference": "讨论 GroqBot 1.0 定位时"
+          },
+          {
+            "label": "案例",
+            "text": "Lauren Tan 使用许多连接器将 GroqBot 连接到日历、Google Sheets、银行账户、X Money 和 X 等，使其能够主动获取上下文。",
+            "reference": "Lauren 分享个人使用经验"
+          },
+          {
+            "label": "观点",
+            "text": "技能设计应避免上下文污染，不应将所有技能应用于每次对话。",
+            "reference": "讨论技能设计原则"
+          },
+          {
+            "label": "类比",
+            "text": "Lauren 使用技能的方式更像宏扩展，仅在有意调用时引入。",
+            "reference": "解释技能使用方式"
+          },
+          {
+            "label": "观点",
+            "text": "技能的人类可读性不一定转化为智能体性能，高级用户可能进行评估和消融研究。",
+            "reference": "讨论技能优化"
+          },
+          {
+            "label": "观点",
+            "text": "团队不断重写 GroqBot，以适应模型进步，避免构建过时功能。",
+            "reference": "讨论产品演进"
+          },
+          {
+            "label": "金句",
+            "text": "我认为人们可能会陷入我所说的“生产力剧场”，即过度关注生产力工具配置而忽视实际产出。",
+            "reference": "讨论 AI 工具使用时"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128724609763877013:f4d46c9edaadc400": {
+      "itemId": "tweet:2128724609763877013",
+      "sourceHash": "f4d46c9edaadc400",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Swyx：🆕 Deep Dive on Grok Bot 1.0 @poteto tells her bot to go talk to a coworker’s...",
+      "url": "https://x.com/swyx/status/2128724609763877013",
+      "generatedAt": "2026-12-04T11:37:44.092Z",
+      "summary": {
+        "title": "Swyx 深度解析 Grok Bot 1.0：当团队每个人都拥有一个 AI 机器人",
+        "summary": "Swyx 在 AI Engineer CODE 活动上与 Lauren 和 Matt 深入探讨了 Grok Bot 1.0 的实践。他们展示了当团队中每个成员都拥有一个 AI 机器人时，工作流程如何被重塑：机器人可以在 Slack 中互相沟通、自动处理 Jira 任务、辅助新员工入职、将 X 上的反馈转化为工作项，甚至能捕捉会议中遗漏的性能优化想法。Lauren 分享了她的“In Your Own Words”技能，以及如何将过去的会话转化为可复用的技能，并探讨了跨模型评估同一技能的方法。Matt 则解释了为什么机器人需要独立的虚拟机，以及为什么他的现场演示比精修视频更有说服力。整个讨论揭示了 AI 机器人如何从简单的自动化工具演变为团队协作的积极参与者，以及这种转变对工程文化、反馈循环和产品迭代速度的深远影响。",
+        "excerpts": [
+          {
+            "label": "案例",
+            "text": "Lauren 让她的机器人在 Slack 中与同事的机器人对话，弄清楚变更内容，然后带着一个 PR 回来。",
+            "reference": "00:00-02:35"
+          },
+          {
+            "label": "数据",
+            "text": "一个月内产生了 11,000 个 PR，其中可能不到 20% 是新功能。",
+            "reference": "15:28"
+          },
+          {
+            "label": "观点",
+            "text": "机器人捕捉到了 Lauren 在会议中遗漏的性能优化想法。",
+            "reference": "12:37"
+          },
+          {
+            "label": "类比",
+            "text": "那个带着武士刀来开会的机器人，暗示了 AI 机器人可能带来的意外或激进行为。",
+            "reference": "13:45"
+          },
+          {
+            "label": "方法",
+            "text": "Lauren 的“In Your Own Words”技能：用一句话总结自己的表达方式，让机器人模仿。",
+            "reference": "17:24"
+          },
+          {
+            "label": "观点",
+            "text": "为什么机器人需要自己的虚拟机：隔离环境、安全性和资源管理。",
+            "reference": "44:00"
+          },
+          {
+            "label": "观点",
+            "text": "Matt 的现场演示比精修视频更有说服力，因为真实感更能展示机器人的实际能力。",
+            "reference": "51:38"
           }
         ],
         "materials": []
