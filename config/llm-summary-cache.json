@@ -1,7 +1,7 @@
 {
   "version": 1,
   "promptVersion": "deep-read-zh-v1",
-  "updatedAt": "2026-12-04T11:37:44.093Z",
+  "updatedAt": "2026-12-05T04:36:36.299Z",
   "summaries": {
     "deep-read-zh-v1:tweet:2071740419030053227:9f69343745e629b3": {
       "itemId": "tweet:2071740419030053227",
@@ -23077,6 +23077,186 @@
             "label": "观点",
             "text": "Matt 的现场演示比精修视频更有说服力，因为真实感更能展示机器人的实际能力。",
             "reference": "51:38"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128659841426325550:ccecb45d6d14a128": {
+      "itemId": "tweet:2128659841426325550",
+      "sourceHash": "ccecb45d6d14a128",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Swyx：not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters,...",
+      "url": "https://x.com/swyx/status/2128659841426325550",
+      "generatedAt": "2026-12-05T04:36:15.685Z",
+      "summary": {
+        "title": "Swyx 澄清 Latent Space 播客正在招聘全职记者、制作人和研究员",
+        "summary": "Swyx 在 X 上回应了关于 Latent Space 播客不招聘的传言，明确表示该说法不实。他提到，主要由 @ricmac 负责的 Latent Space 播客正在招聘全职记者、制作人和研究员，覆盖三个方向：1）初创公司，2）企业级，3）模型/产品评测。推文附带了招聘链接，并说明完整计划即将公布，但急需有才华的写作者。工作地点优先旧金山，也接受美国远程。该推文获得了 29 个赞、2 次转发和 20 条回复，表明 AI 社区对 Latent Space 的招聘动态有一定关注。",
+        "excerpts": [
+          {
+            "label": "观点",
+            "text": "Swyx 直接否认了“不招聘”的说法，强调 Latent Space 播客正在积极招聘。",
+            "reference": "推文开头：not true!"
+          },
+          {
+            "label": "案例",
+            "text": "招聘职位包括全职记者、制作人和研究员，覆盖初创公司、企业级、模型/产品评测三个领域。",
+            "reference": "推文正文：we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers and researchers for covering 1) startups, 2) enterprise, and 3) model/product reviews"
+          },
+          {
+            "label": "数据",
+            "text": "该推文互动数据：29 个赞、2 次转发、20 条回复。",
+            "reference": "推文互动统计"
+          },
+          {
+            "label": "金句",
+            "text": "“full plan coming but we need talented writers!” 表明完整招聘计划即将公布，但急需有才华的写作者。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "案例",
+            "text": "工作地点优先旧金山，也接受美国远程。",
+            "reference": "推文正文：SF preferred, US remote ok"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128547882261532843:a41480d42c80736f": {
+      "itemId": "tweet:2128547882261532843",
+      "sourceHash": "a41480d42c80736f",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Peter Yang：I don’t think it’s an exaggeration to say that I now consume most content...",
+      "url": "https://x.com/petergyang/status/2128547882261532843",
+      "generatedAt": "2026-12-05T04:36:22.356Z",
+      "summary": {
+        "title": "Peter Yang：AI 正在颠覆媒体，创作者需同时为人和 AI 代理创作",
+        "summary": "Peter Yang 在推文中指出，他现在大部分在线内容都是通过 AI 聊天线程消费的，这并非夸张。他撰写了一篇文章，探讨 AI 如何像颠覆软件一样颠覆媒体，以及创作者应如何应对。核心观点包括：创作者现在需要为两类用户制作内容——人类和 AI 代理，两者的需求截然不同：人类想要 TL;DR 摘要，而代理愿意阅读 100 多页的全文。付费墙模式存在天花板，付费订阅面临流失问题，订阅者更愿意为福利和社区付费，而不是为了阅读文章的其余部分。AI 代理也将冲击广告和赞助模式，因为整个数字媒体行业依赖于人们亲自看到广告，但人们将越来越依赖代理来总结新闻通讯、播客等内容，目前还没有人找到很好地变现这种代理流量的方法。创作者应如何应对？他的朋友 Elena Verna 提出了一个很好的观点：内容应该从基本实用需求上升到马斯洛需求层次中的情感和归属需求。人们仍然会想阅读能引起共鸣或触动情感神经的个人随笔或观点文章。在一个你甚至不确定自己是在与人还是与代理在线交谈的世界里，真实的人际联系只会变得更加有价值。",
+        "excerpts": [
+          {
+            "label": "观点",
+            "text": "我现在大部分在线内容都是通过 AI 聊天线程消费的，这并不夸张。",
+            "reference": "推文开头"
+          },
+          {
+            "label": "观点",
+            "text": "创作者现在需要为两类用户制作内容：人类和 AI 代理。这些用户的需求截然不同。人类想要 TL;DR，而代理愿意阅读 100 多页。",
+            "reference": "推文第1点"
+          },
+          {
+            "label": "案例",
+            "text": "根据我自己的经验和与顶级新闻通讯作者的交流，付费订阅存在流失问题。订阅者更有可能为福利和社区付费，而不是为了阅读文章的其余部分。",
+            "reference": "推文第2点"
+          },
+          {
+            "label": "观点",
+            "text": "代理也将冲击广告和赞助。整个数字媒体行业依赖于人们亲自看到广告，但人们将越来越依赖代理来总结新闻通讯、播客等。我认为还没有人找到很好地变现这种代理流量的方法。",
+            "reference": "推文第3点"
+          },
+          {
+            "label": "观点",
+            "text": "内容应该从基本实用需求上升到马斯洛需求层次中的情感和归属需求。人们仍然会想阅读能引起共鸣或触动情感神经的个人随笔或观点文章。",
+            "reference": "推文第4点，引用 Elena Verna"
+          },
+          {
+            "label": "金句",
+            "text": "在一个你甚至不确定自己是在与人还是与代理在线交谈的世界里，真实的人际联系只会变得更加有价值。",
+            "reference": "推文结尾"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128599927366300118:e9c2c1d05fa93204": {
+      "itemId": "tweet:2128599927366300118",
+      "sourceHash": "e9c2c1d05fa93204",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Matt Turck：Google's Comeback, US vs. China & What Happens Next in AI: My conversation with...",
+      "url": "https://x.com/mattturck/status/2128599927366300118",
+      "generatedAt": "2026-12-05T04:36:30.159Z",
+      "summary": {
+        "title": "Matt Turck 对话 Nathan Lambert：谷歌回归、中美 AI 竞争与开源模型未来",
+        "summary": "Matt Turck 与 Nathan Lambert 的深度对话，围绕 AI 研究实验室文化、前沿模型发布策略、开源模型的经济性与安全性、中美 AI 竞争及后训练研究的未来展开。Lambert 认为谷歌凭借 TPU 和垂直整合重回竞争，而 AI 实验室的胜负取决于人才密度与使命文化；他批评 Anthropic 的安全文化存在盲点，并解读 Dario Amodei 关于放慢前沿的论述。对话还探讨了可读思维链的消失、编码之后 AI 自动化的下一个领域、软件奇点的怀疑、Trillium 非营利实验室的定位、开源后训练的真实成本、定制开源模型能否追赶前沿、开源模型如何盈利、黄仁勋回归对开源 AI 的影响、美国计算规则与中国开源实验室、中美模型蒸馏争议、华盛顿对中国模型的标签化、开源模型的隐私与网络攻击风险，以及后训练中最令人兴奋的开放问题。Lambert 预测 2027 年将出现生物学突破。",
+        "excerpts": [
+          {
+            "label": "观点",
+            "text": "谷歌的回归得益于 TPU 和垂直整合，使其在 AI 竞赛中重新占据有利位置。",
+            "reference": "0:53 Neon and Google's comeback"
+          },
+          {
+            "label": "观点",
+            "text": "AI 研究实验室的胜负取决于人才密度和使命文化，而非单纯的资金或算力。",
+            "reference": "4:36 What makes an AI research lab culture win"
+          },
+          {
+            "label": "观点",
+            "text": "Anthropic 的安全文化存在盲点，可能过度关注某些风险而忽视其他重要问题。",
+            "reference": "7:28 Anthropic's culture and its safety blind spots"
+          },
+          {
+            "label": "观点",
+            "text": "可读的思维链正在消失，因为模型输出越来越复杂，难以被人类理解。",
+            "reference": "13:22 Why readable chain of thought is going away"
+          },
+          {
+            "label": "观点",
+            "text": "Nathan Lambert 怀疑仅靠软件就能实现奇点，认为硬件和物理世界的限制不可忽视。",
+            "reference": "20:45 Why he doubts a software-only singularity"
+          },
+          {
+            "label": "数据",
+            "text": "开源后训练研究的真实成本远高于外界想象，需要大量算力和数据投入。",
+            "reference": "31:25 What open post-training research really costs"
+          },
+          {
+            "label": "观点",
+            "text": "开源模型即使不便宜，仍有使用价值，因为用户可以完全掌控模型和数据。",
+            "reference": "40:19 If open models aren't cheaper, why use them"
+          },
+          {
+            "label": "预测",
+            "text": "Nathan Lambert 预测 2027 年将出现生物学领域的重大突破。",
+            "reference": "1:07:38 Prediction: a biology breakthrough in 2027"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128600927053758801:ec5acec90d56d1a5": {
+      "itemId": "tweet:2128600927053758801",
+      "sourceHash": "ec5acec90d56d1a5",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Google Labs：We want to play your games! Here's your challenge: build a game around...",
+      "url": "https://x.com/GoogleLabs/status/2128600927053758801",
+      "generatedAt": "2026-12-05T04:36:36.298Z",
+      "summary": {
+        "title": "Google Labs 发起假日游戏挑战：用 Pillowfort 链接提交你的作品",
+        "summary": "Google Labs 在 X 平台发布推文，邀请开发者围绕“假日混乱”主题制作游戏，并在回复中提交 Pillowfort 链接。Google Labs 表示将尽可能多地试玩这些游戏，并挑选部分优秀作品进行展示，甚至可能加入其官方展示页面。该推文获得了 395 个赞、32 次转发和 28 条回复，显示出一定的社区关注度。推文还附带了一个链接（https://t.co/Xqf9q3DZxM），可能指向更详细的挑战规则或 Pillowfort 平台。这一活动旨在鼓励创作者利用 Google 的工具或平台进行游戏开发，同时为 Google Labs 的展示页面收集内容。",
+        "excerpts": [
+          {
+            "label": "挑战主题",
+            "text": "围绕“假日混乱”构建游戏，主题明确且具有节日氛围。",
+            "reference": "推文原文：build a game around navigating the holiday chaos"
+          },
+          {
+            "label": "提交方式",
+            "text": "要求开发者在回复中提供 Pillowfort 链接，便于 Google Labs 直接访问和试玩。",
+            "reference": "推文原文：drop your Pillowfort link in the replies"
+          },
+          {
+            "label": "试玩承诺",
+            "text": "Google Labs 承诺将尽可能多地试玩提交的游戏，体现对社区作品的重视。",
+            "reference": "推文原文：We'll playtest as many as we can"
+          },
+          {
+            "label": "奖励机制",
+            "text": "优秀作品将获得公开推荐，甚至可能被加入 Google Labs 的官方展示页面，增加曝光机会。",
+            "reference": "推文原文：shoutout some of our favorites (that may even get added to our showcase 😊)"
+          },
+          {
+            "label": "互动数据",
+            "text": "推文获得 395 个赞、32 次转发和 28 条回复，显示活动引发了一定程度的参与和讨论。",
+            "reference": "推文互动数据：likes=395, retweets=32, replies=28"
           }
         ],
         "materials": []
