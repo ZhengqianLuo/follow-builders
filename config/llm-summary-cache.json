@@ -1,7 +1,7 @@
 {
   "version": 1,
   "promptVersion": "deep-read-zh-v1",
-  "updatedAt": "2026-12-05T04:36:36.299Z",
+  "updatedAt": "2026-12-06T04:10:10.622Z",
   "summaries": {
     "deep-read-zh-v1:tweet:2071740419030053227:9f69343745e629b3": {
       "itemId": "tweet:2071740419030053227",
@@ -23257,6 +23257,176 @@
             "label": "互动数据",
             "text": "推文获得 395 个赞、32 次转发和 28 条回复，显示活动引发了一定程度的参与和讨论。",
             "reference": "推文互动数据：likes=395, retweets=32, replies=28"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:podcast:01a2427a-14b8-79a0-a673-7dbadc6cdc64:71716fefa53b11f5": {
+      "itemId": "podcast:01a2427a-14b8-79a0-a673-7dbadc6cdc64",
+      "sourceHash": "71716fefa53b11f5",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Latent Space: Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly",
+      "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
+      "generatedAt": "2026-12-06T04:09:53.290Z",
+      "summary": {
+        "title": "Ode 内幕：Anthropic 的 15 亿美元 AI 服务豪赌",
+        "summary": "本期播客深入探讨了 Ode 的创立背景、运营模式与战略思考。Ode 由连续创业者 Chris 和 Eddie 创立，团队核心成员多来自人才密度极高的 LiveRamp。他们最初考虑过产品路线，但担心被实验室或现有企业碾压，最终在 Travis May 的启发下转向服务业务，认为最大的 AI 机会被困在现有企业内部。Ode 的前身 Fractional 在默默无闻中运营了两年半，凭借卓越交付在私募股权领域建立了声誉，并于 2024 年 5 月转型为 Ode，与 Anthropic 和 Blackstone 等投资者组成合资企业，成为独立公司。Ode 的使命是确保 AI 的好处广泛惠及经济，缩小 AI 能力与经济现实之间的差距。他们采用小型精英团队（通常 2-3 名工程师加一名兼职 PM）深入客户现场，以价值定价和风险共担模式交付高影响力项目。团队强调超额交付、保持灵活性、使用评估指导开发，并避免构建很快会被更智能模型取代的解决方案。Ode 认为模型本身就是平台，不打算构建自己的平台。他们面临的最大挑战是招聘足够多的优秀通才工程师，因为业务增长受限于吸收和培训新人的能力。",
+        "excerpts": [
+          {
+            "label": "万亿服务业务愿景",
+            "text": "Ode 的目标是建立尽可能大的业务，认为当前可以建立万亿美元的服务业务。",
+            "reference": "00:00:00"
+          },
+          {
+            "label": "从 Word 交付到默默运营",
+            "text": "Ode 的前身团队有约 30 人，交付源代码时使用 Microsoft Word，之后默默运营了两年半。",
+            "reference": "00:00:00"
+          },
+          {
+            "label": "小团队大影响",
+            "text": "四个合适的人加上合适的技术和初始条件，可以在几个月内对客户公司产生十亿美元的影响。",
+            "reference": "00:00:00"
+          },
+          {
+            "label": "LiveRamp 人才网络",
+            "text": "LiveRamp 人才密度高，许多前员工加入了 Ode，包括第一位工程师和第三位联合创始人 Travis May（曾任 LiveRamp CEO）。",
+            "reference": "00:00:00"
+          },
+          {
+            "label": "转向服务业务的原因",
+            "text": "Ode 最初考虑过产品创意，但担心被实验室或现有企业碾压，最终转向服务业务。",
+            "reference": "00:00:00"
+          },
+          {
+            "label": "医疗 AI 机会在内部",
+            "text": "Travis May 认为最大的医疗 AI 机会在现有企业内部，外部创业公司难以竞争，因此 Ode 决定帮助这些企业。",
+            "reference": "00:00:00"
+          },
+          {
+            "label": "工程师的吸引力",
+            "text": "Hugh Wimberly 是 Ode 的第五位工程招聘，加入时公司已盈利，他被吸引是因为可以每 3-6 个月处理新问题。",
+            "reference": "00:00:00"
+          },
+          {
+            "label": "无销售团队",
+            "text": "Ode 的业务主要来自口碑和入站需求，没有传统销售团队，由负责人（principal）塑造合作项目。",
+            "reference": "00:00:00"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128900038587998660:37b71fe393b35094": {
+      "itemId": "tweet:2128900038587998660",
+      "sourceHash": "37b71fe393b35094",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Peter Yang：Maybe I'm a dinosaur, but I don't get the hype around cloud threads for...",
+      "url": "https://x.com/petergyang/status/2128900038587998660",
+      "generatedAt": "2026-12-06T04:09:57.795Z",
+      "summary": {
+        "title": "Peter Yang：我可能是个老古董，但我不理解日常知识工作用云线程有什么可兴奋的",
+        "summary": "Peter Yang 在 X 上表达了对云线程（cloud threads）用于日常知识工作的怀疑。他自称“老古董”，认为云线程无法使用他的主浏览器或电脑，导致需要保持登录的网站难以使用；即使可以在虚拟机上登录，也经常被登出。对于视频编辑和内容工作，他不想为了编辑而上传数 GB 的文件到云端。他承认云线程对编程很有用，但质疑自己是否遗漏了什么。这条推文获得了 206 个赞、3 次转发和 113 条回复，引发了关于云线程适用场景的讨论。",
+        "excerpts": [
+          {
+            "label": "观点",
+            "text": "我可能是个老古董，但我不理解日常知识工作用云线程有什么可兴奋的。",
+            "reference": "推文开头"
+          },
+          {
+            "label": "案例",
+            "text": "它们无法使用我的主浏览器或电脑，所以很难处理任何我需要保持登录的网站。是的，我可以在虚拟机上登录，但经常被登出。",
+            "reference": "推文第1点"
+          },
+          {
+            "label": "案例",
+            "text": "对于视频编辑和内容工作，我不想为了编辑而上传多个 GB 到云端。",
+            "reference": "推文第2点"
+          },
+          {
+            "label": "观点",
+            "text": "我理解云线程对编程来说很棒。我是不是遗漏了什么？",
+            "reference": "推文结尾"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128905274945872095:ef17af7a9e55902e": {
+      "itemId": "tweet:2128905274945872095",
+      "sourceHash": "ef17af7a9e55902e",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Dan Shipper：What is the future of Basecamp in a world where anyone can vibe code a rough...",
+      "url": "https://x.com/danshipper/status/2128905274945872095",
+      "generatedAt": "2026-12-06T04:10:06.313Z",
+      "summary": {
+        "title": "Dan Shipper 对话 Jason Fried：AI 时代 Basecamp 的未来与 SaaS 的变局",
+        "summary": "Dan Shipper 在 Every Podcast 中采访了 Basecamp 联合创始人兼 CEO Jason Fried，探讨在任何人周末就能 vibe code 出粗略版本的当下，Basecamp 的未来。Jason 分享了 37signals 全面拥抱 AI 的历程：一年前团队还未用 AI 写代码，如今他们正同时将 HEY 重写为六个原生应用，预计约 10 周完成，而过去需要一年多；支持团队首次提交 PR。他反驳了“SaaSpocalypse”的笼统说法，认为价格点很重要，79 美元/月的 Basecamp 让用户自建动力不足，且群体软件比个人工具难替代得多。Jason 认为现在创办软件公司比以往更难，有客户和声誉的公司仍占优势，但新入局者“并入高速公路”更难。在 Shape Up 方法论中，AI 让探索成本极低，团队从写 pitch 转为“直接做出来看看”，但纪律仍需保持，否则产品会变成“郊区蔓延”而非“紧凑的城市包裹”。他还提到 Basecamp 中的 AI 代理速度快、产出多，在活动视图中淹没了人类，如同“两个物种在同一空间工作，一个跑得更快”。节目涵盖 AI 改变 37signals 的构建方式、为人类和代理设计产品、SaaSpocalypse 是否真实、群体软件为何更难替代等话题。",
+        "excerpts": [
+          {
+            "label": "观点",
+            "text": "一年前，他的团队还没用 AI 写代码。现在他们正同时将 HEY 重写为六个原生应用，大约 10 周完成，而过去需要一年多。支持团队的人第一次提交了 PR。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "观点",
+            "text": "SaaSpocalypse 这个词太宽泛了。价格点很重要：如果你每月付 79 美元用 Basecamp，自己构建的动力就小得多。群体软件是完全不同的挑战，为自己做东西比做 60 个人赖以运营业务的东西容易一千倍。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "观点",
+            "text": "现在创办软件公司比以往更难。Jason 认为他的职业生涯在今天不可能发生。如果你已经有势头、客户和声誉，你状态不错，但“如今并入高速公路要难得多”。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "类比",
+            "text": "有了代理，Shape Up 的胃口小了很多，但纪律必须保持。否则你的产品会变成“郊区蔓延”，而 Jason 想要的是“紧凑的城市包裹”。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "案例",
+            "text": "探索现在太便宜了，如果 37signals 有人有想法，他们不写 pitch。Jason 告诉他们“直接去做出来，然后我们一起看”。",
+            "reference": "推文正文"
+          },
+          {
+            "label": "金句",
+            "text": "Basecamp 中的代理太快、太多产，在活动视图中淹没了人类。用 Jason 的话说：“这几乎就像我们现在是两个物种在同一个空间里一起工作，只是一个跑得比另一个快。”",
+            "reference": "推文正文"
+          }
+        ],
+        "materials": []
+      }
+    },
+    "deep-read-zh-v1:tweet:2128964891298144590:c6c5291768b16592": {
+      "itemId": "tweet:2128964891298144590",
+      "sourceHash": "c6c5291768b16592",
+      "promptVersion": "deep-read-zh-v1",
+      "title": "Swyx：Forward Deployed Engineering is the fastest growing tech job sector according...",
+      "url": "https://x.com/swyx/status/2128964891298144590",
+      "generatedAt": "2026-12-06T04:10:10.622Z",
+      "summary": {
+        "title": "Swyx：前向部署工程是增长最快的技术岗位，并推出新播客",
+        "summary": "Swyx 引用 Lenny Rachitsky 的观点，指出前向部署工程（Forward Deployed Engineering, FDE）是增长最快的技术岗位。他宣布推出新的播客节目，该节目是与 Anthropic 旗下 Ode 团队合作的首个播客，将完整讲述 Ode 从创立到以约 100 人团队、服务型业务模式获得来自蚂蚁集团、黑石、Hellman & Friedman、高盛等机构 15 亿美元融资的故事。Swyx 强调高质量 FDE 既困难又有价值，并邀请听众订阅。",
+        "excerpts": [
+          {
+            "label": "观点",
+            "text": "前向部署工程是增长最快的技术岗位。",
+            "reference": "推文开头，引用 @lennysan"
+          },
+          {
+            "label": "案例",
+            "text": "Ode 团队以约 100 人的规模，作为服务型业务，获得了来自蚂蚁集团、黑石、Hellman & Friedman、高盛等机构的 15 亿美元融资。",
+            "reference": "推文中段"
+          },
+          {
+            "label": "观点",
+            "text": "高质量的前向部署工程既非常困难又极具价值。",
+            "reference": "推文结尾"
+          },
+          {
+            "label": "金句",
+            "text": "stay a while and listen! and subscribe ofc",
+            "reference": "推文结尾"
           }
         ],
         "materials": []
